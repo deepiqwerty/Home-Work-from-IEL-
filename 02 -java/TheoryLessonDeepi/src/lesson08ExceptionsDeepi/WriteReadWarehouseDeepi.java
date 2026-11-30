@@ -26,6 +26,12 @@ public class WriteReadWarehouseDeepi {
 
 		productsToLoad.add(new ProductsDeepi("Test", 0, 0));
 		save(productsToLoad);
+		
+		List<ProductsDeepi> loadedProducts = readProducts();
+		System.out.println("\n--- Products read from warehouse.txt ---");
+		for (ProductsDeepi p : loadedProducts) {
+			System.out.println(p);
+		}
 	}
 
 	static void save(List<ProductsDeepi> products) {

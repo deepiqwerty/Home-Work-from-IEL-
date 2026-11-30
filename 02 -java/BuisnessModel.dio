@@ -1,0 +1,77 @@
+<mxfile host="65bd71144e">
+    <diagram id="mvc-architecture" name="MVC Architecture">
+        <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                
+                <!-- USER -->
+                <mxCell id="user" value="User" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+                    <mxGeometry x="90" y="90" width="50" height="90" as="geometry"/>
+                </mxCell>
+
+                <!-- VIEW -->
+                <mxCell id="view" value="VIEW&#xa;(PersonnelManagement)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#FFD966;strokeWidth=3;fontStyle=1;fontSize=14;arcSize=20;" vertex="1" parent="1">
+                    <mxGeometry x="340" y="90" width="240" height="90" as="geometry"/>
+                </mxCell>
+
+                <!-- CONTROLLER -->
+                <mxCell id="controller" value="CONTROLLER &amp; FACTORY&#xa;(PersonnelController, EmployeeFactory)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#82B366;strokeWidth=3;fontStyle=1;fontSize=14;arcSize=20;" vertex="1" parent="1">
+                    <mxGeometry x="320" y="300" width="280" height="90" as="geometry"/>
+                </mxCell>
+
+                <!-- MODEL -->
+                <mxCell id="model" value="MODEL&#xa;(Company, Employee, Developer,&#xa;Manager, Consultants)" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#6C8EBF;strokeWidth=3;fontStyle=1;fontSize=14;arcSize=20;" vertex="1" parent="1">
+                    <mxGeometry x="330" y="510" width="260" height="100" as="geometry"/>
+                </mxCell>
+
+                <!-- DATABASE / CSV -->
+                <mxCell id="database" value="CSV Storage&#xa;(DataBase)" style="shape=cylinder3;whiteSpace=wrap;html=0;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+                    <mxGeometry x="720" y="505" width="110" height="110" as="geometry"/>
+                </mxCell>
+
+                <!-- ARROWS: User <-> View -->
+                <mxCell id="edge-user-view" value="User interacting&#xa;with View" style="endArrow=classic;startArrow=classic;html=0;strokeWidth=2;fontSize=12;fontColor=#333333;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="user" target="view">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+
+                <!-- ARROWS: View <-> Controller -->
+                <mxCell id="edge-view-ctrl" value="Request&#xa;Process" style="endArrow=classic;html=0;strokeWidth=2;fontSize=12;fontColor=#333333;exitX=0.35;exitY=1;exitDx=0;exitDy=0;entryX=0.37;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="view" target="controller">
+                    <mxGeometry x="-0.1" y="-35" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-ctrl-view" value="Rendering the&#xa;content" style="endArrow=classic;html=0;strokeWidth=2;fontSize=12;fontColor=#333333;exitX=0.63;exitY=0;exitDx=0;exitDy=0;entryX=0.65;entryY=1;entryDx=0;entryDy=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="controller" target="view">
+                    <mxGeometry x="0.1" y="45" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+
+                <!-- ARROWS: Controller <-> Model -->
+                <mxCell id="edge-ctrl-model" value="Asking Model&#xa;to provide Data" style="endArrow=classic;html=0;strokeWidth=2;fontSize=12;fontColor=#333333;exitX=0.37;exitY=1;exitDx=0;exitDy=0;entryX=0.36;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="controller" target="model">
+                    <mxGeometry x="-0.1" y="-50" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-model-ctrl" value="Returning the&#xa;Data" style="endArrow=classic;html=0;strokeWidth=2;fontSize=12;fontColor=#333333;exitX=0.64;exitY=0;exitDx=0;exitDy=0;entryX=0.63;entryY=1;entryDx=0;entryDy=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="model" target="controller">
+                    <mxGeometry x="0.1" y="45" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+
+                <!-- ARROWS: Model <-> CSV Storage -->
+                <mxCell id="edge-model-db" value="Saving / Reading&#xa;CSV Data" style="endArrow=classic;html=0;strokeWidth=2;fontSize=12;fontColor=#333333;exitX=1;exitY=0.35;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;entryPerimeter=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="model" target="database">
+                    <mxGeometry y="22" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="edge-db-model" value="Response from&#xa;CSV" style="endArrow=classic;html=0;strokeWidth=2;fontSize=12;fontColor=#333333;exitX=0;exitY=0.65;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.65;entryDx=0;entryDy=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="database" target="model">
+                    <mxGeometry y="22" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

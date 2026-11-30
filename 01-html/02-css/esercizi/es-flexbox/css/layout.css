@@ -77,16 +77,87 @@
     flex: 1 1 300px;
 }
 
+.card-header{
+    display: flex;
+    justify-content: space-between;
+}
+
+.badge{
+    align-self: flex-start;
+}
+
+.card-text{
+    flex-grow: 1;
+}
+
+
 
 /* ------------------------------ 6. CHI SIAMO ------------------------------ */
 /* Selettori utili: .about-inner, .about-media, .about-text, .stats, .stat */
 
+.about-inner{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.about-media{
+    order: 2;
+}
+.about-text 
+.stats{
+    display: flex;
+    justify-content: space-around;
+} 
+
+.stat{
+    display: flex;
+    flex-direction: column;
+}
 
 
 /* ----------------------------- 7. NEWSLETTER ------------------------------ */
 /* Selettori utili: .newsletter-inner, .newsletter-text, .newsletter-form, .newsletter-row */
 
+.newsletter-inner{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
 
+.newsletter-text{
+    flex: 1;
+}
+
+.newsletter-form{
+    flex: 1;
+} 
+
+.newsletter-row{
+    display: flex;
+    gap: .5rem;
+}
 
 /* ------------------------------- 8. FOOTER -------------------------------- */
 /* Selettori utili: .footer-cols, .footer-col, .footer-bottom, .social-links */
+
+.footer-cols{
+    display: flex;
+    gap: 40px;
+}
+
+.footer-col{
+    flex: 1;
+}
+
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: .85rem;
+
+}
+.social-links{
+    display: flex;
+    gap: 16px;
+}

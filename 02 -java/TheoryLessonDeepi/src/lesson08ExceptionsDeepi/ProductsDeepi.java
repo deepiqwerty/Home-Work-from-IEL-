@@ -1,5 +1,6 @@
 package lesson08ExceptionsDeepi;
 
+import java.util.Locale;
 import java.util.Scanner;
 
 public class ProductsDeepi {
@@ -32,6 +33,7 @@ public class ProductsDeepi {
 	public static ProductsDeepi fromCSV(String line) {
 		Scanner sc = new Scanner(line);
 	    sc.useDelimiter(";"); // .useDelimeter - stop reading when you find a semicolon
+	    sc.useLocale(Locale.US); // tells the Scanner to read numbers using US formatting rules—specifically, using a dot (.) as the decimal separator instead of a comma (,).
 	    String name = sc.next();
 	    double price = sc.nextDouble();
 	    int amount = sc.nextInt();
