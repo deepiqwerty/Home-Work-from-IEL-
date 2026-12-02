@@ -3,7 +3,7 @@ package businessStructureDeepi.model;
 // Inherits shared fields (id, name, baseSalary) and methods from the abstract Employee class
 public class Developer extends Employee {
 
-	// Specific field for Developer (e.g., "Frontend", "Backend", "Fullstack")
+	// Addition of attribute in Developer (e.g., "Frontend", "Backend", "Fullstack")
 	// Stores specialization info unique to developers that isn't in Employee
 	private String developerType;
 
@@ -13,7 +13,7 @@ public class Developer extends Employee {
 		this.developerType = developerType;
 	}
 
-	// Mandatory implementation of Employee's abstract calculateSalary() method
+	// Mandatory implementation of methods from the parent class Employee
 	// Must be overridden because Employee defines it without a body
 	@Override
 	public double calculateSalary() {

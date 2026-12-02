@@ -8,7 +8,7 @@ public class ExternalConsultant extends Employee {
 	private double fee;
 
 	// Constructor: We have to  passes 0.0 as baseSalary cannot be given to the contractor as he is paid by flat fee)
-	public ExternalConsultant(String name, double baseSalary, String contractType, double fee) {
+	public ExternalConsultant(String name, String contractType, double fee) {
 		super(name, 0.0);
 		this.contractType = contractType;
 		this.fee = fee;
@@ -20,10 +20,10 @@ public class ExternalConsultant extends Employee {
 		return this.fee;
 	}
 
-	// Formats the consultant's data as a single CSV line, keeping id, name, and baseSalary in columns 1-3
+	// Formats the consultant's data as a single CSV line
 	@Override
 	public String toCSV() {
-		return "EXTERNAL CONSULTANT," + this.getId() + "," + this.getName() + "," + this.getBaseSalary() + "," + this.contractType + "," + this.fee;
+		return "EXTERNAL CONSULTANT," + this.getId() + "," + this.getName() +  "," + this.getBaseSalary() + "," + this.contractType + "," + this.fee;
 	}
 
 	// Getters and setters for ExternalConsultant-specific fields
@@ -46,7 +46,7 @@ public class ExternalConsultant extends Employee {
 	// Returns a readable text description of the external consultant
 	@Override
 	public String toString() {
-		return "Employee " + getName() + " is a " + contractType + " contractor";
+		return "Employee " + getName() + " is a " + contractType + " Consultant";
 	}
 
 }

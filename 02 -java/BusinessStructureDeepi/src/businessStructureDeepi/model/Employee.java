@@ -1,19 +1,21 @@
 package businessStructureDeepi.model;
 
-// Abstract parent template: cannot create "new Employee()" directly
+// Abstract parent class - "Employee"
 public abstract class Employee {
 
-	// Shared fields inherited by all employee subclasses
-	// Info that is going to be in the shared class
+	// Shared fields across all inherited subclasses 
+	// Mandatory info that is going to be in the shared class
 	private int id;
 	private String name;
 	private double baseSalary;
-
-	// Constructor: initializes shared data when a child subclass calls super(...)
+	private static int nextId = 1; // MUST be static so it's shared across all employees!
+	
+	// Constructor shared data when a child subclass calls super(...)
 	// To create an employee, this is the mandatory info I need to give
-	public Employee(String name, double baseSalary) {
-		this.name = name;
-		this.baseSalary = baseSalary;
+	public Employee(String name, double baseSalary ) {
+	    this.name = name;
+	    this.baseSalary = baseSalary;
+	    this.id = nextId++;
 	}
 
 	// Abstract methods (no body): every child subclass MUST implement these

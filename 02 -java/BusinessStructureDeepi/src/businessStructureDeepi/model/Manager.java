@@ -1,6 +1,6 @@
 package businessStructureDeepi.model;
 
-// Manager inherits all fields and methods from the Employee base class
+// Manager also inherits all fields and methods from the Employee base class
 public class Manager extends Employee {
 	
 	// Specific attributes only a Manager has
@@ -26,7 +26,7 @@ public class Manager extends Employee {
 		return "MANAGER," + this.getId() + "," + this.getName() + "," + this.getBaseSalary() + "," + this.managerType + "," + this.bonusSalary;
 	}
 
-	// Getter and Setter for managerType (lets other classes read or change it safely)
+	// Getter and Setter for managerType 
 	public String getManagerType() {
 		return managerType;
 	}
@@ -35,7 +35,7 @@ public class Manager extends Employee {
 		this.managerType = managerType;
 	}
 
-	// Getter and Setter for bonusSalary (lets other classes read or change it safely)
+	// Getter and Setter for bonusSalary 
 	public double getbonusSalary() {
 		return bonusSalary;
 	}
