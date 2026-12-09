@@ -1,5 +1,7 @@
 package if_for_switch_for_Deepi;
 
+import java.util.Scanner;
+
 public class ExcerciseDeepi {
 	
 	public static void main(String[] args) {
@@ -38,8 +40,18 @@ public class ExcerciseDeepi {
 		
 		//Solution
 		
+		Scanner toChoose = new Scanner(System.in);
+		System.out.println("Enter a number between 10 and 20");
 		
+		int chosenNumber = toChoose.nextInt();
 		
+		if (chosenNumber < 10 || chosenNumber > 20) {
+			System.out.println("Invalid! The number is not between 10 and 20.");
+		}else {
+			System.out.println("Valid! You entered: " + chosenNumber);
+		}
+		
+		toChoose.close();
 	}
 	
 

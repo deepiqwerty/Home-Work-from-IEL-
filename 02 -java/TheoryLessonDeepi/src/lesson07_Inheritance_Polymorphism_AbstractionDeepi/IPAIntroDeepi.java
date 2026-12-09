@@ -148,4 +148,13 @@ public class IPAIntroDeepi {
 		 */
 	
 	
+	
+	// ---------------------------- SUMMARY -----------------------------------------
+	/*
+	- Encapsulation: keep data private, and change it only through public methods. 
+	- Inheritance: a child class gets the attributes and methods of its parent class. 
+	- Polymorphism: the same method call does different things, depending on the object. 
+	- Abstraction: hide the details, and show only what is important. 
+	*/
+	
 }

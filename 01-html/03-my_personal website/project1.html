@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World At Sea — Alaska Cruises</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER: Logo, Nav, and CTA inside one flex container -->
+    <header class="site-header">
+        <div class="container header-flex">
+            <a href="project1.html" class="logo">World At Sea</a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#experiences">Experiences</a></li>
+                    <li><a href="#highlights">Highlights</a></li>
+                    <li><a href="#footer">Contacts</a></li>
+                </ul>
+            </nav>
+
+            <a href="https://www.celebritycruises.com/int" class="btn btn-primary header-cta" target="_blank" rel="noopener">
+                Book Cruise
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION: 4 nested flex levels + text first in HTML (image reordered via CSS on mobile) -->
+        <section id="hero" class="section hero-section">
+            <div class="container hero">
+
+                <!-- Level 2: Text Column -->
+                <div class="hero-text">
+                    <span class="badge">Alaska Expedition</span>
+                    <h1>Sail Beyond Your Imagination</h1>
+                    <p class="lead">
+                        Welcome to Alaska, a land of breathtaking landscapes, magnificent glaciers, and endless natural beauty.
+                        Discover a destination where adventure meets tranquillity, and every journey brings a new experience.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#experiences" class="btn btn-primary">Explore Routes</a>
+                        <a href="#highlights" class="btn btn-secondary">View Highlights</a>
+                    </div>
+
+                    <!-- Level 3: Stats Row (stays a row on both mobile and desktop) -->
+                    <div class="stats-row">
+                        <!-- Level 4: Individual Stat -->
+                        <div class="stat-item">
+                            <span class="stat-number">100k+</span>
+                            <span class="stat-label">Glaciers</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">3,000+</span>
+                            <span class="stat-label">Scenic Fjords</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">7 Days</span>
+                            <span class="stat-label">Average Voyage</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Level 2: Media Column (order: -1 on mobile CSS puts this on top) -->
+                <div class="hero-media">
+                    <img src="savedImages/Alaska2.png" alt="Scenic view of Alaska glaciers and snow-capped mountains" class="hero-img">
+
+                    <div class="mini-cards">
+                        <article class="mini-card">
+                            <h2>Best Season</h2>
+                            <p>May through September</p>
+                        </article>
+                        <article class="mini-card">
+                            <h2>Departure Ports</h2>
+                            <p>Seattle &amp; Vancouver</p>
+                        </article>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- THREE-CARD SECTION: Auto-wrapping cards with bottom-aligned links -->
+        <section id="experiences" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="badge">Destinations</span>
+                    <h2>Three Things to Know About Alaska</h2>
+                    <p>From towering walls of blue ice to vibrant coastal ports, every stop offers something unforgettable.</p>
+                </div>
+
+                <div class="cards-grid">
+                    <article class="card">
+                        <h3>Glacier Exploration</h3>
+                        <p>Witness magnificent tidewater glaciers up close.</p>
+                        <a href="#highlights" class="card-link">Learn more &rarr;</a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Wildlife Encounters</h3>
+                        <p>
+                            Keep your eyes open for humpback whales breaching in deep fjords, bald eagles soaring overhead,
+                            sea lions resting on floating icebergs, and grizzly bears along the shoreline in their natural habitat.
+                        </p>
+                        <a href="#highlights" class="card-link">Learn more &rarr;</a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Coastal Towns</h3>
+                        <p>
+                            Explore charming ports like Juneau and Ketchikan filled with local culture, colourful streets, and fresh seafood.
+                        </p>
+                        <a href="#highlights" class="card-link">Learn more &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ALTERNATING BLOCKS: Identical HTML order (image first, text second) -->
+        <section id="highlights" class="section">
+            <div class="container alternating-wrapper">
+
+                <article class="feature-block">
+                    <img src="savedImages/glacier.webp" alt="Cruise ship sailing near Alaska glaciers" class="feature-img">
+                    <div class="feature-content">
+                        <span class="badge">Highlight 01</span>
+                        <h2>Unforgettable Fjord Cruising</h2>
+                        <p>
+                            Alaska is famous for its spectacular glaciers, where enormous walls of ice meet the deep blue ocean.
+                            Sail through tranquil passages surrounded by towering peaks.
+                        </p>
+                        <ul class="feature-list">
+                            <li>Close-up views of Hubbard and Sawyer Glaciers</li>
+                            <li>Guided onboard naturalist commentary</li>
+                            <li>Panoramic deck observation lounges</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="feature-block">
+                    <img src="savedImages/alaskanCulture.jpg" alt="Alaskan coastal scenery and wildlife habitat" class="feature-img">
+                    <div class="feature-content">
+                        <span class="badge">Highlight 02</span>
+                        <h2>Authentic Alaskan Culture</h2>
+                        <p>
+                            Step ashore to experience traditional heritage, historic Gold Rush railways, and welcoming coastal communities.
+                            Visiting from Italy? Explore international sailings directly with Celebrity Cruises.
+                        </p>
+                        <a href="https://www.celebritycruises.com/int" class="btn btn-primary" target="_blank" rel="noopener">
+                            Read More
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER: Brand summary + 3 link columns + copyright/social bar -->
+    <footer id="footer" class="site-footer">
+        <div class="container footer-wrapper">
+
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="project1.html" class="logo">World At Sea</a>
+                    <p>The adventure of a lifetime is waiting for you. Created by Deepika for the Web Development course.</p>
+                </div>
+
+                <div class="footer-columns">
+                    <div class="footer-col">
+                        <h3>Destinations</h3>
+                        <ul>
+                            <li><a href="#experiences">Juneau</a></li>
+                            <li><a href="#experiences">Ketchikan</a></li>
+                            <li><a href="#experiences">Inside Passage</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Experiences</h3>
+                        <ul>
+                            <li><a href="#highlights">Glacier Viewing</a></li>
+                            <li><a href="#highlights">Whale Watching</a></li>
+                            <li><a href="#highlights">Shore Excursions</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3>Resources</h3>
+                        <ul>
+                            <li><a href="https://www.celebritycruises.com/int" target="_blank" rel="noopener">Celebrity Cruises</a></li>
+                            <li><a href="#hero">Back to Top</a></li>
+                            <li><a href="project1.html">Course Home</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 World At Sea</p>
+                <div class="social-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
