@@ -1,6 +1,4 @@
-/* ==========================================================================
-   1. RESET & BASE STYLES (Mobile First: 375px+)
-   ========================================================================== */
+/* 1. Base & Reset Styles */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -30,6 +28,7 @@ ul {
     list-style: none;
 }
 
+/* 2. Layout & Reusable Section Helpers */
 /* Centered page container */
 .container {
     width: min(1100px, 92vw);
@@ -40,13 +39,12 @@ ul {
     padding: 3rem 0;
 }
 
+/* Light mint background for alternating sections */
 .section-alt {
     background-color: #f0f9f4;
 }
 
-/* ==========================================================================
-   2. TYPOGRAPHY, BADGES & BUTTONS
-   ========================================================================== */
+/* 3. Typography */
 h1 {
     font-size: clamp(2rem, 4.6vw, 3.5rem);
     line-height: 1.15;
@@ -64,6 +62,7 @@ h3 {
     color: #0f5132;
 }
 
+/* 4. UI Components (Badges & Buttons) */
 .badge {
     display: inline-block;
     align-self: flex-start;
@@ -108,9 +107,7 @@ h3 {
     background-color: #dcfce7;
 }
 
-/* ==========================================================================
-   3. HEADER & MOBILE NAVIGATION (flex-wrap + order + flex-basis: 100%)
-   ========================================================================== */
+/* 5. Header & Navigation */
 .site-header {
     background-color: #ffffff;
     border-bottom: 1px solid #d1fae5;
@@ -139,7 +136,7 @@ h3 {
     font-size: 0.88rem;
 }
 
-/* On mobile, nav drops below logo + CTA across the full width */
+/* Mobile-first: Navigation wraps to a second row beneath logo and CTA */
 .main-nav {
     order: 3;
     flex-basis: 100%;
@@ -165,17 +162,13 @@ h3 {
     color: #15803d;
 }
 
-/* ==========================================================================
-   4. HERO SECTION (4 Nested Flex Levels + Image First on Mobile via order)
-   ========================================================================== */
-/* Level 1: Hero container */
+/* 6. Hero Section */
 .hero {
     display: flex;
     flex-direction: column;
     gap: 2rem;
 }
 
-/* Level 2: Text column */
 .hero-text {
     display: flex;
     flex-direction: column;
@@ -188,7 +181,7 @@ h3 {
     gap: 0.85rem;
 }
 
-/* Level 3: Stats row (remains a horizontal row on mobile AND desktop) */
+/* Key metrics / statistics row */
 .stats-row {
     display: flex;
     flex-direction: row;
@@ -198,7 +191,6 @@ h3 {
     border-top: 1px solid #d1fae5;
 }
 
-/* Level 4: Individual stat */
 .stat-item {
     display: flex;
     flex-direction: column;
@@ -216,7 +208,7 @@ h3 {
     color: #4b5563;
 }
 
-/* Level 2: Media column — placed above text on mobile without changing HTML */
+/* Mobile-first: Media stacks above text */
 .hero-media {
     display: flex;
     flex-direction: column;
@@ -230,6 +222,7 @@ h3 {
     object-fit: cover;
 }
 
+/* Highlight cards below hero image */
 .mini-cards {
     display: flex;
     flex-direction: column;
@@ -256,9 +249,7 @@ h3 {
     color: #374151;
 }
 
-/* ==========================================================================
-   5. THREE-CARD SECTION (Auto-wrapping + Bottom-aligned links)
-   ========================================================================== */
+/* 7. Cards Grid Section */
 .section-header {
     display: flex;
     flex-direction: column;
@@ -295,7 +286,7 @@ h3 {
     color: #374151;
 }
 
-/* Pushes "Learn more" to the exact bottom of every card regardless of text length */
+/* Pushes card link to the bottom regardless of content height */
 .card-link {
     margin-top: auto;
     align-self: flex-start;
@@ -309,9 +300,7 @@ h3 {
     text-decoration: underline;
 }
 
-/* ==========================================================================
-   6. ALTERNATING BLOCKS (Image on top on mobile, alternating on desktop)
-   ========================================================================== */
+/* 8. Alternating Feature Blocks */
 .alternating-wrapper {
     display: flex;
     flex-direction: column;
@@ -349,9 +338,7 @@ h3 {
     color: #143625;
 }
 
-/* ==========================================================================
-   7. FOOTER (Brand + 3 Link Columns + Bottom Bar)
-   ========================================================================== */
+/* 9. Site Footer */
 .site-footer {
     background-color: #0f5132;
     color: #ecfdf5;
@@ -438,11 +425,9 @@ h3 {
     color: #ffffff;
 }
 
-/* ==========================================================================
-   8. BONUS BREAKPOINT: TABLET (min-width: 768px)
-   Mini-cards in a row, Footer columns in 2 columns, Footer bottom in a row
-   ========================================================================== */
+/* 10. Responsive Breakpoints (Tablet: >= 768px) */
 @media screen and (min-width: 768px) {
+    /* Place mini-cards side-by-side */
     .mini-cards {
         flex-direction: row;
     }
@@ -451,6 +436,7 @@ h3 {
         flex: 1;
     }
 
+    /* Arrange footer links into a 2-column grid */
     .footer-columns {
         flex-direction: row;
         flex-wrap: wrap;
@@ -460,6 +446,7 @@ h3 {
         flex: 1 1 45%;
     }
 
+    /* Align copyright and social links horizontally */
     .footer-bottom {
         flex-direction: row;
         justify-content: space-between;
@@ -467,9 +454,7 @@ h3 {
     }
 }
 
-/* ==========================================================================
-   9. DESKTOP BREAKPOINT (min-width: 1024px)
-   ========================================================================== */
+/* 11. Responsive Breakpoints (Desktop: >= 1024px) */
 @media screen and (min-width: 1024px) {
     /* Header: Logo, Nav, and CTA on a single line */
     .main-nav {
@@ -503,7 +488,7 @@ h3 {
         height: 360px;
     }
 
-    /* Alternating Blocks: Side-by-side, second block reversed */
+    /* Feature Blocks: Side-by-side layout, reversing direction on even items */
     .feature-block {
         flex-direction: row;
         align-items: center;
@@ -523,7 +508,7 @@ h3 {
         height: 340px;
     }
 
-    /* Footer: Brand on left + 3 equal columns on right */
+    /* Footer: Brand on left, link columns in a single horizontal row */
     .footer-top {
         flex-direction: row;
         justify-content: space-between;
